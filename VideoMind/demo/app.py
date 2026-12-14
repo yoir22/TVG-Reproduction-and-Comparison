@@ -1,5 +1,6 @@
 # Copyright (c) 2025 Ye Liu. Licensed under the BSD-3-Clause license.
 
+# Independent reproduction: text-only attribution and optional local demo clips.
 import html
 import json
 import os
@@ -28,22 +29,20 @@ BASE_MODEL_REPO = 'Qwen/Qwen2-VL-2B-Instruct'
 MODEL = 'model_zoo/VideoMind-2B'
 MODEL_REPO = 'yeliudev/VideoMind-2B'
 
-TITLE = 'VideoMind: A Chain-of-LoRA Agent for Long Video Reasoning'
+TITLE = 'VideoMind-2B | Independent reproduction'
 
-BADGE = """
-<h3 align="center" style="margin-top: -0.5em;">A Chain-of-LoRA Agent for Long Video Reasoning</h3>
-<div style="display: flex; justify-content: center; gap: 5px; margin-bottom: -0.7em !important;">
-    <a href="https://arxiv.org/abs/2503.13444" target="_blank"><img src="https://img.shields.io/badge/arXiv-2503.13444-red"></a>
-    <a href="https://videomind.github.io/" target="_blank"><img src="https://img.shields.io/badge/Project-Page-brightgreen"></a>
-    <a href="https://huggingface.co/collections/yeliudev/videomind-67dd41f42c57f0e7433afb36" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue"></a>
-    <a href="https://huggingface.co/datasets/yeliudev/VideoMind-Dataset" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-orange"></a>
-    <a href="https://github.com/yeliudev/VideoMind/blob/main/README.md" target="_blank"><img src="https://img.shields.io/badge/License-BSD--3--Clause-purple"></a>
-    <a href="https://github.com/yeliudev/VideoMind" target="_blank"><img src="https://img.shields.io/github/stars/yeliudev/VideoMind"></a>
-</div>
+INTRO = """
+# VideoMind-2B
+
+This independent research demo uses the original VideoMind model by Ye Liu,
+Kevin Qinghong Lin, Chang Wen Chen and Mike Zheng Shou.
+
+[Paper](https://arxiv.org/abs/2503.13444) · [Project](https://videomind.github.io/) ·
+[Source](https://github.com/yeliudev/VideoMind) ·
+[Models](https://huggingface.co/collections/yeliudev/videomind-67dd41f42c57f0e7433afb36) ·
+[Dataset](https://huggingface.co/datasets/yeliudev/VideoMind-Dataset) ·
+[License](https://github.com/yeliudev/VideoMind/blob/main/LICENSE)
 """
-
-LOGO = '<p align="center"><img width="350" src="https://raw.githubusercontent.com/yeliudev/VideoMind/refs/heads/main/.github/logo.png"></p>'
-DISC = 'VideoMind is a multi-modal agent framework that enhances video reasoning by emulating *human-like* processes, such as *breaking down tasks*, *localizing and verifying moments*, and *synthesizing answers*. This demo showcases how VideoMind-2B handles video-language tasks. Please open an <a href="https://github.com/yeliudev/VideoMind/issues/new" target="_blank">issue</a> if you meet any problems.'  # noqa
 
 # yapf:disable
 EXAMPLES = [
@@ -65,6 +64,7 @@ EXAMPLES = [
     [f'{PATH}/examples/DTInxNfWXVc_210.0_360.0.mp4', "Find the video segment that corresponds to the given textual query 'man with headphones talking'.", ['pla', 'gnd', 'ver']],
 ]
 # yapf:enable
+EXAMPLES = [sample for sample in EXAMPLES if os.path.isfile(sample[0])]
 
 # https://github.com/gradio-app/gradio/pull/10552
 JS = """
@@ -100,6 +100,8 @@ def seconds_to_hms(seconds):
 
 
 def random_sample():
+    if not EXAMPLES:
+        return gr.skip(), gr.skip(), gr.skip()
     return random.choice(EXAMPLES)
 
 
@@ -127,11 +129,11 @@ def main(video, prompt, role, max_candidates, temperature, max_new_tokens):
     history = []
 
     if not video:
-        gr.Warning('Please upload a video or click [Random] to sample one.')
+        gr.Warning('Please upload a video.')
         return history
 
     if not prompt:
-        gr.Warning('Please provide a prompt or click [Random] to sample one.')
+        gr.Warning('Please provide a prompt.')
         return history
 
     if 'gnd' not in role and 'ans' not in role:
@@ -562,16 +564,13 @@ def build_demo():
         type='messages',
         height='70em',
         resizable=True,
-        avatar_images=[f'{PATH}/assets/user.png', f'{PATH}/assets/bot.png'],
         placeholder='A conversation with VideoMind',
         label='VideoMind')
 
     prompt = gr.Textbox(label='Text Prompt', placeholder='Ask a question about the video...')
 
     with gr.Blocks(title=TITLE, js=JS) as demo:
-        gr.HTML(LOGO)
-        gr.HTML(BADGE)
-        gr.Markdown(DISC)
+        gr.Markdown(INTRO)
 
         with gr.Row():
             with gr.Column(scale=3):
@@ -616,7 +615,7 @@ def build_demo():
                 prompt.render()
 
                 with gr.Row():
-                    random_btn = gr.Button(value='🔮 Random')
+                    random_btn = gr.Button(value='🔮 Random', visible=bool(EXAMPLES))
                     random_btn.click(random_sample, None, [video, prompt, role])
 
                     reset_btn = gr.ClearButton([video, prompt, chat], value='🗑️ Reset')
@@ -627,7 +626,8 @@ def build_demo():
                     ctx = ctx.then(main, [video, prompt, role, max_candidates, temperature, max_new_tokens], chat)
                     ctx.then(enable_btns, None, [random_btn, reset_btn, submit_btn])
 
-                gr.Examples(examples=EXAMPLES, inputs=[video, prompt, role], examples_per_page=3)
+                if EXAMPLES:
+                    gr.Examples(examples=EXAMPLES, inputs=[video, prompt, role], examples_per_page=3)
 
             with gr.Column(scale=5):
                 chat.render()
@@ -639,4 +639,4 @@ if __name__ == '__main__':
     demo = build_demo()
 
     demo.queue()
-    demo.launch(server_name='0.0.0.0', allowed_paths=[f'{PATH}/assets', f'{PATH}/examples'])
+    demo.launch(server_name='0.0.0.0', allowed_paths=[f'{PATH}/examples'] if EXAMPLES else [])

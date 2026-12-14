@@ -4,8 +4,9 @@ by Jiajin Tang*, Zhengxuan Wei*, Yuchen Zhu, Cheng Shi, Guanbin Li, Liang Lin, S
 
 *Equal contribution; †Corresponding Author
 
+> This directory is part of an independent reproduction. The abstract and method description below are from the [upstream project](https://github.com/SooLab/Sim-DETR). See the [reproduction guide](../docs/reproduction.md) for local changes.
 
-[![arXiv:2509.23867](https://img.shields.io/badge/arXiv-2509.23867-red)](https://arxiv.org/abs/2509.23867)
+[Paper](https://arxiv.org/abs/2509.23867) · [Source code](https://github.com/SooLab/Sim-DETR) · [License](LICENSE)
 
 ----------
 ## Abstract
@@ -14,15 +15,12 @@ Temporal sentence grounding aims to identify exact moments in a video that corre
 
 ----------
 ## Framework
-<p align="center">
-  <img src="assets/framework.png" width="700"/>
-</p>
+
+[View the architecture diagram in the authors’ repository](https://github.com/SooLab/Sim-DETR/blob/1965e994bd4ef486c2a9b137ef4b0b57837330c3/assets/framework.png).
 
 ----------
 
 ## Prerequisites
-
-> See the [reproduction guide](../docs/reproduction.md) for the combined repository. Original project: [SooLab/Sim-DETR](https://github.com/SooLab/Sim-DETR).
 
 ### 1. Prepare datasets
 #### QVHighlights

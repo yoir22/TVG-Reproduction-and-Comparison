@@ -4,7 +4,9 @@
 
 Please refer to [EVAL.md](EVAL.md) for setting up the environment and preparing the checkpoints.
 
-Example videos can be downloaded at [here](https://huggingface.co/spaces/yeliudev/VideoMind-2B/tree/main/data).
+This independent demo links to the [original VideoMind project](https://github.com/yeliudev/VideoMind) and uses Gradio’s default chat appearance. The model and checkpoint requirements are unchanged.
+
+Upload a video you have permission to use, or place optional [upstream example clips](https://huggingface.co/spaces/yeliudev/VideoMind-2B/tree/main/data) in `demo/examples/` before starting the app. The example gallery and Random button appear only when matching local clips are present.
 
 ## 🕹️ Launch Demo
 

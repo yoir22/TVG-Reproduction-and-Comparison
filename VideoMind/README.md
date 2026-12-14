@@ -1,18 +1,8 @@
-> [QVHighlights reproduction guide](../docs/reproduction.md) · [Upstream VideoMind](https://github.com/yeliudev/VideoMind). The tables below are from the original project.
+# VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning
 
-<p align="center">
-  <img width="350" src=".github/logo.png">
-</p>
+> This directory is part of an independent reproduction. The benchmark tables below report the original authors’ results. See the [reproduction guide](../docs/reproduction.md) and [our validation results](../results/comparison.md).
 
-<h2 align="center">VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded<br>Video Reasoning</h2>
-
-<p align="center">
-  <a href="https://arxiv.org/abs/2503.13444" target="_blank"><img src="https://img.shields.io/badge/arXiv-2503.13444-red"></a>
-  <a href="https://videomind.github.io/" target="_blank"><img src="https://img.shields.io/badge/Project-Page-brightgreen"></a>
-  <a href="https://huggingface.co/collections/yeliudev/videomind-67dd41f42c57f0e7433afb36" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue"></a>
-  <a href="https://huggingface.co/datasets/yeliudev/VideoMind-Dataset" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-orange"></a>
-  <a href="https://huggingface.co/spaces/yeliudev/VideoMind-2B" target="_blank"><img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-sm-dark.svg"></a>
-</p>
+[Paper](https://arxiv.org/abs/2503.13444) · [Project page](https://videomind.github.io/) · [Upstream repository](https://github.com/yeliudev/VideoMind) · [Models](https://huggingface.co/collections/yeliudev/videomind-67dd41f42c57f0e7433afb36) · [Dataset](https://huggingface.co/datasets/yeliudev/VideoMind-Dataset) · [License](LICENSE)
 
 <p align="center">
   <a href="https://yeliu.dev/" target="_blank">Ye Liu</a><sup>1&dagger;</sup>, <a href="https://qhlin.me/" target="_blank">Kevin Qinghong Lin</a><sup>2&dagger;</sup>, <a href="https://web.comp.polyu.edu.hk/chencw/" target="_blank">Chang Wen Chen</a><sup>1</sup>, <a href="https://sites.google.com/view/showlab" target="_blank">Mike Zheng Shou</a><sup>2</sup>
@@ -23,7 +13,7 @@
 
 **VideoMind** is a multi-modal agent framework that enhances video reasoning by emulating *human-like* processes, such as *breaking down tasks*, *localizing* and *verifying* moments, and *synthesizing answers*. This approach addresses the unique challenges of temporal-grounded reasoning in a progressive strategy.
 
-<p align="center"><img width="750" src=".github/method.png"></p>
+[View the method diagram in the authors’ repository](https://github.com/yeliudev/VideoMind/blob/6721d2564eeb9ea8ab6c0ab8eaa39bd231ee8927/.github/method.png).
 
 ## 🔥 News
 
@@ -60,7 +50,7 @@ See [BENCHMARK.md](docs/BENCHMARK.md) for full evaluation results.
 
 ## 🕹️ Gradio Demo
 
-https://github.com/user-attachments/assets/a4d99c05-aa73-4ed9-a275-2362a201bfec
+[Watch the upstream demo](https://github.com/user-attachments/assets/a4d99c05-aa73-4ed9-a275-2362a201bfec).
 
 Play with our [online demo](https://huggingface.co/spaces/yeliudev/VideoMind-2B) or see [DEMO.md](docs/DEMO.md) for guidelines about how to deploy it locally.
 
@@ -172,5 +162,3 @@ Please kindly cite our paper if you find this project helpful.
   year={2026}
 }
 ```
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yeliudev/VideoMind&type=Timeline)](https://www.star-history.com/#yeliudev/VideoMind&Timeline)

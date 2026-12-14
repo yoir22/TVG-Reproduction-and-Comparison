@@ -1,5 +1,7 @@
 # 时序视频定位（TVG）的复现与对比
 
+> **学术声明**　本仓库是面向学习与研究的非官方复现项目。Sim-DETR 和 VideoMind 的模型与原始代码由各自团队开发，相关权利归原权利人所有。这里的复现工作包括环境与脚本适配、实验复现、统一评测和可视化分析。各子项目沿用原许可证，详见[第三方声明](THIRD_PARTY_NOTICES.md)。
+
 给定一段视频和一句自然语言描述，模型能否找出描述对应的起止时间？本项目在 **QVHighlights 验证集的 1,550 条查询**上，对比了 [Sim-DETR](Sim-DETR/) 和 [VideoMind-2B](VideoMind/) 的时间定位结果。两个模型使用同一套评测代码。
 
 [环境配置](docs/environment.md) · [复现步骤](docs/reproduction.md) · [指标 CSV](results/metrics.csv) · [逐查询对比](results/comparison.md) · [来源与许可](THIRD_PARTY_NOTICES.md)
@@ -45,7 +47,7 @@ python tools/cases.py --sim "$SIM_VAL"
 
 ## 来源与致谢
 
-本项目整理了两份开源实现。复现工作包括训练与推理入口适配、分块重试和结果校验、统一评测及案例可视化。上游论文和代码如下。
+原论文、代码和数据集的出处如下。引用模型方法或数据集时，请引用相应的原始工作。
 
 - Tang 等，[Sim-DETR: Unlock DETR for Temporal Sentence Grounding](https://arxiv.org/abs/2509.23867)，ICCV 2025。[原仓库](https://github.com/SooLab/Sim-DETR) · [MIT 许可](Sim-DETR/LICENSE)
 - Liu 等，[VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning](https://arxiv.org/abs/2503.13444)，ICLR 2026。[原仓库](https://github.com/yeliudev/VideoMind) · [BSD-3-Clause 许可](VideoMind/LICENSE)
