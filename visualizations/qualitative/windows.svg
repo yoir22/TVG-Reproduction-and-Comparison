@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<title>QVHighlights validation · Top-1 windows against annotated moments</title>
+<rect width="1000" height="620" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#1b3044">
+<text x="26" y="36" font-size="22" text-anchor="start" font-weight="700">Where do the predictions overlap?</text>
+<text x="973" y="36" font-size="15" text-anchor="end" font-weight="400">QVHighlights  /  validation</text>
+<text x="196" y="71" font-size="14" text-anchor="middle" font-weight="400">0s</text>
+<path d="M196 82V579" stroke="#e2e8ef" stroke-dasharray="4 4"/>
+<text x="316" y="71" font-size="14" text-anchor="middle" font-weight="400">30s</text>
+<path d="M316 82V579" stroke="#e2e8ef" stroke-dasharray="4 4"/>
+<text x="436" y="71" font-size="14" text-anchor="middle" font-weight="400">60s</text>
+<path d="M436 82V579" stroke="#e2e8ef" stroke-dasharray="4 4"/>
+<text x="556" y="71" font-size="14" text-anchor="middle" font-weight="400">90s</text>
+<path d="M556 82V579" stroke="#e2e8ef" stroke-dasharray="4 4"/>
+<text x="676" y="71" font-size="14" text-anchor="middle" font-weight="400">120s</text>
+<path d="M676 82V579" stroke="#e2e8ef" stroke-dasharray="4 4"/>
+<text x="796" y="71" font-size="14" text-anchor="middle" font-weight="400">150s</text>
+<path d="M796 82V579" stroke="#e2e8ef" stroke-dasharray="4 4"/>
+<text x="978" y="71" font-size="14" text-anchor="end" font-weight="700">Windows (s)</text>
+<text x="26" y="97" font-size="15" text-anchor="start" font-weight="700">Query 4625</text>
+<text x="26" y="127" font-size="15" text-anchor="start" font-weight="400">Ground truth</text>
+<rect x="196" y="115" width="600" height="14" fill="#f1f4f8"/>
+<rect x="332" y="115" width="112" height="14" fill="#388960"/>
+<text x="978" y="127" font-size="14" text-anchor="end" font-weight="400">34–62</text>
+<text x="26" y="153" font-size="15" text-anchor="start" font-weight="400">Sim-DETR</text>
+<rect x="196" y="141" width="600" height="14" fill="#f1f4f8"/>
+<rect x="332" y="141" width="112" height="14" fill="#4878a8"/>
+<text x="978" y="153" font-size="14" text-anchor="end" font-weight="400">34–62</text>
+<text x="26" y="179" font-size="15" text-anchor="start" font-weight="400">VideoMind-2B</text>
+<rect x="196" y="167" width="600" height="14" fill="#f1f4f8"/>
+<rect x="332" y="167" width="112" height="14" fill="#e69a47"/>
+<text x="978" y="179" font-size="14" text-anchor="end" font-weight="400">34–62</text>
+<path d="M26 193H978" stroke="#dae2ea"/>
+<text x="26" y="219" font-size="15" text-anchor="start" font-weight="700">Query 5914</text>
+<text x="26" y="249" font-size="15" text-anchor="start" font-weight="400">Ground truth</text>
+<rect x="196" y="237" width="600" height="14" fill="#f1f4f8"/>
+<rect x="564" y="237" width="88" height="14" fill="#388960"/>
+<text x="978" y="249" font-size="14" text-anchor="end" font-weight="400">92–114</text>
+<text x="26" y="275" font-size="15" text-anchor="start" font-weight="400">Sim-DETR</text>
+<rect x="196" y="263" width="600" height="14" fill="#f1f4f8"/>
+<rect x="396" y="263" width="112" height="14" fill="#4878a8"/>
+<text x="978" y="275" font-size="14" text-anchor="end" font-weight="400">50–78</text>
+<text x="26" y="301" font-size="15" text-anchor="start" font-weight="400">VideoMind-2B</text>
+<rect x="196" y="289" width="600" height="14" fill="#f1f4f8"/>
+<rect x="564" y="289" width="88" height="14" fill="#e69a47"/>
+<text x="978" y="301" font-size="14" text-anchor="end" font-weight="400">92–114</text>
+<path d="M26 315H978" stroke="#dae2ea"/>
+<text x="26" y="341" font-size="15" text-anchor="start" font-weight="700">Query 5862</text>
+<text x="26" y="371" font-size="15" text-anchor="start" font-weight="400">Ground truth</text>
+<rect x="196" y="359" width="600" height="14" fill="#f1f4f8"/>
+<rect x="284" y="359" width="8" height="14" fill="#388960"/>
+<rect x="340" y="359" width="24" height="14" fill="#388960"/>
+<rect x="436" y="359" width="24" height="14" fill="#388960"/>
+<text x="978" y="371" font-size="14" text-anchor="end" font-weight="400">22–24 · 36–42 · 60–66</text>
+<text x="26" y="397" font-size="15" text-anchor="start" font-weight="400">Sim-DETR</text>
+<rect x="196" y="385" width="600" height="14" fill="#f1f4f8"/>
+<rect x="340" y="385" width="24" height="14" fill="#4878a8"/>
+<text x="978" y="397" font-size="14" text-anchor="end" font-weight="400">36–42</text>
+<text x="26" y="423" font-size="15" text-anchor="start" font-weight="400">VideoMind-2B</text>
+<rect x="196" y="411" width="600" height="14" fill="#f1f4f8"/>
+<rect x="204" y="411" width="56" height="14" fill="#e69a47"/>
+<text x="978" y="423" font-size="14" text-anchor="end" font-weight="400">2–16</text>
+<path d="M26 437H978" stroke="#dae2ea"/>
+<text x="26" y="463" font-size="15" text-anchor="start" font-weight="700">Query 10029</text>
+<text x="26" y="493" font-size="15" text-anchor="start" font-weight="400">Ground truth</text>
+<rect x="196" y="481" width="600" height="14" fill="#f1f4f8"/>
+<rect x="636" y="481" width="56" height="14" fill="#388960"/>
+<text x="978" y="493" font-size="14" text-anchor="end" font-weight="400">110–124</text>
+<text x="26" y="519" font-size="15" text-anchor="start" font-weight="400">Sim-DETR</text>
+<rect x="196" y="507" width="600" height="14" fill="#f1f4f8"/>
+<rect x="500" y="507" width="112" height="14" fill="#4878a8"/>
+<text x="978" y="519" font-size="14" text-anchor="end" font-weight="400">76–104</text>
+<text x="26" y="545" font-size="15" text-anchor="start" font-weight="400">VideoMind-2B</text>
+<rect x="196" y="533" width="600" height="14" fill="#f1f4f8"/>
+<rect x="492" y="533" width="128" height="14" fill="#e69a47"/>
+<text x="978" y="545" font-size="14" text-anchor="end" font-weight="400">74–106</text>
+<path d="M26 559H978" stroke="#dae2ea"/>
+<text x="26" y="602" font-size="13" text-anchor="start" font-weight="400">Source: QVHighlights (Lei et al.)  ·  Selected windows and predictions  ·  CC BY-NC-SA 4.0</text>
+</g>
+</svg>
